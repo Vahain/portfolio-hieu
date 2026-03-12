@@ -1,6 +1,6 @@
 # Nguyen Van Hieu - Portfolio Website
 
-A modern, immersive portfolio website built with Next.js 14, React 18, TypeScript, Three.js, and Framer Motion.
+A modern, immersive portfolio website built with Next.js 14, React 18, TypeScript, Three.js, and Framer Motion and heart 💖.
 
 ## 🚀 Features
 
